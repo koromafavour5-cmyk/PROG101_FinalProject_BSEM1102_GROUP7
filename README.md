@@ -13,9 +13,53 @@ The main problems are:
 To design Clinic Queue SL, a simple patient queue and triage system that registers patients, ranks them by urgency, calls the next patient fairly and keeps a daily record of waiting times.
 
 ## Objectives
+
 - Register patients.
 - Assign triage categories.
 - Generate unique queue numbers.
 - Call patients according to priority.
 - Manage patients who temporarily leave the waiting area.
-- Book follow-up appointmen
+- Book follow-up appointment.
+  
+## Scope and Requirements
+
+- The system focuses on:
+- Patient registration.
+- Patient triage.
+- Queue management.
+- Calling patients.
+- Temporary absence management.
+- Follow-up appointments.
+- Daily reporting.
+
+## Proposed System and Main Features
+Clinic Queue SL will provide a more organized way of managing hospital queues.
+Its main features include:
+
+- Patient registration and validation.
+- Triage classification.
+- Queue-number assignment.
+- Priority-based patient calling.
+- Automatic upgrading of routine patients who wait more than 60 minutes.
+
+## Computational Thinking
+The project applies four computational thinking concepts:
+- Decomposition: Breaking the patient queue process into smaller modules.
+- Pattern Recognition: Identifying repeated steps in the patient journey.
+- Abstraction: Focusing on important patient and queue information.
+- Algorithm Design: Developing step-by-step instructions for managing patient queues.
+
+## System Requirements
+## Functional Requirements
+- Register patients.
+- Assign triage levels.
+- Generate queue numbers.
+- Call the next patient.
+- Manage patient returns
+   
+## Non-Functional Requirements
+- Offline operation.
+- Basic-device compatibility.
+- English and Krio language accessibility.
+- Restricted access for authorized staff.
+
