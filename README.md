@@ -1,6 +1,9 @@
 # PROG101_FinalProject_BSEM1102_GROUP7
 Clinic Queue SL – Design of a patient queue and triage system for a hospital outpatient area. It registers patients, ranks them by urgency, calls the next patient fairly and records waiting times
 
+## Overview
+Clinic queue SL is a proposed digital system designed to improve patient queue management in hospitals. it organizes patient registration, triage, queue numbering and priority-based calling while helping reduce waiting times and improve record management.
+
 ## The Problem
 
 During the group's visit to 34 Hospital, some problems were identified in the outpatient waiting area.
